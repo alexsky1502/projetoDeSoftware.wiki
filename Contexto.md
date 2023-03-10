@@ -1,4 +1,0 @@
-## O Projeto
-
-## A ideia
-
