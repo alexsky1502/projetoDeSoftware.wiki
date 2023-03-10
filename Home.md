@@ -1,1 +1,1 @@
-Welcome to the projetoDeSoftware wiki!
+Repositório para projeto da disciplina Projeto de Software.
