@@ -1,5 +1,5 @@
 ## O projeto
-- O nosso projeto será um site de mercado, onde o usuário seleciona os produtos desejados e que são entregues na residência.
+- O nosso projeto será um site de mercado, onde o usuário seleciona os produtos desejados e que são entregues via delivery.
 ## Contexto
 
 ## Integrantes
