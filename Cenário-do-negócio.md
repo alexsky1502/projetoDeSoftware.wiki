@@ -40,3 +40,4 @@ Os responsáveis pelo estoque acessarão um painel contendo as próximas entrega
 ## Diagrama de casos de uso
 
 ![caso-de-uso](https://github.com/alexsky1502/projetoDeSoftware/blob/main/images/4c652a7d-d66f-4921-87a1-915d55c3df22.jpeg)
+![caso-de-uso](https://github.com/alexsky1502/projetoDeSoftware/blob/main/images/9cfff799-8930-4362-b4b6-b2d2b3995926.jpg)
