@@ -6,7 +6,20 @@
 
 ### Transportador
 
-[especificação_transportador.pdf](https://github.com/alexsky1502/projetoDeSoftware/files/11073850/especificacao_transportador.pdf)
+Especificação do caso de uso do transportador.
+
+|Identificador|#Transportadora Nº Referência|
+| :- | :- |
+|Nome|Transportador|
+|Atores|Administrador/Transportador/Cliente|
+|<p>Sumário/</p><p>Descrição</p>|O transportador busca o produto do ecommerce e o entrega ao cliente. |
+|Pré-condição|Estar em contrato fechado com o mercado ecommerce.|
+|Pós-condição|Manter fidelidade de negócios.|
+|Pontos de inclusão |Ao fechar contrato, ter o assunto sobre as comissões pelo serviço já negociado.|
+|Pontos de extensão |<p>Terá as informações dos endereços de todos os clientes que são usuários do ecommerce para concluir os serviços de entrega.</p><p></p>|
+|Fluxo Principal|<p>1\. Transportador é informado que há produtos a ser entregue.</p><p></p><p>2\. Transportador busca o pedido no estoque dos produtos de ecommerce.</p><p></p><p>3\. Administrador informa ao transportador o endereço a ser entregue o pedido.</p><p></p><p>4\. Transportador envia ao cliente mensagens ou email sobre o horário e data de chegada do pedido. </p><p></p><p>5\. Transportador entrega o pedido.</p><p></p><p>6\. Transportador avisa entrega finalizada ao cliente e ao administrador do mercado.</p><p></p><p>7\. Transportador é avaliado pelo cliente.</p>|
+|Fluxos Alternativos|<p>1\. Se o cliente cancelar o pedido e pedir reembolso, o transportador devolve o produto ao estoque do mercado.</p><p></p><p>2\. Transportador atualiza o status de entrega toda vez que algum evento ocorre.</p><p></p><p>3\. Transportador pode ou não se cadastrar em um app de rastreio para cliente acompanhar. </p>|
+|Fluxos de Exceção|<p>1\. Caso o transportador sofra algum acidente e fique impossibilitado de continuar a entrega, a empresa envia um outro transportador e avisa o cliente o atraso da chegada do pedido.</p><p></p><p>2\. Quando, por algum caso qualquer, o produto de entrega for danificado durante a entrega, o transportador se responsabiliza pelos prejuízos.</p><p></p><p>3\. Transportador é reavaliado pela empresa quando houver alguma reclamação do cliente sobre a entrega do pedido.</p>|
 
 
 
