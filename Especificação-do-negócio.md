@@ -6,6 +6,9 @@
 
 ### Transportador
 
+[especificação_transportador.pdf](https://github.com/alexsky1502/projetoDeSoftware/files/11073850/especificacao_transportador.pdf)
+
+
 
 ### Administrador do estoque
 
