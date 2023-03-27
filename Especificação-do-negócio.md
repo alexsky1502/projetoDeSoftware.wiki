@@ -5,8 +5,6 @@
 
 Especificação do caso de uso do cliente
 
-Especificação do caso de uso do consumidor/cliente – Alex Se Yoon Koo 32129319
-
 |Identificador|#cliente\_n°\_referência|
 | :- | :- |
 |Nome|Cliente|
